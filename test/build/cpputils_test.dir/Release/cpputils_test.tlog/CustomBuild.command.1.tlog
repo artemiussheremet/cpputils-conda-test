@@ -1,0 +1,10 @@
+^C:\USERS\ARTEM\SOURCE\REPOS\CPPUTILS-CONDA-TEST\TEST\CMAKELISTS.TXT
+setlocal
+E:\Anaconda\Library\bin\cmake.exe -SC:/Users/Artem/source/repos/cpputils-conda-test/test -BC:/Users/Artem/source/repos/cpputils-conda-test/test/build --check-stamp-file C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

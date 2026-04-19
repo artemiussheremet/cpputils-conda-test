@@ -1,0 +1,10 @@
+^C:\USERS\ARTEM\SOURCE\REPOS\CPPUTILS-CONDA-TEST\TEST\BUILD\CMAKEFILES\072530E1491B8BCDE7CA712F9610E1BA\GENERATE.STAMP.RULE
+setlocal
+E:\Anaconda\Library\bin\cmake.exe -SC:/Users/Artem/source/repos/cpputils-conda-test/test -BC:/Users/Artem/source/repos/cpputils-conda-test/test/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Artem/source/repos/cpputils-conda-test/test/build/cpputils_test.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

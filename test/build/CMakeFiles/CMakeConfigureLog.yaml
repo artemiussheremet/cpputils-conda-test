@@ -1,0 +1,1929 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26200 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/"
+    found: "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "E:\\Anaconda\\envs\\test"
+        - "E:\\Anaconda\\envs\\test\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\usr\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\bin"
+        - "E:\\Anaconda\\envs\\test\\Scripts"
+        - "E:\\Anaconda\\envs\\test\\bin"
+        - "E:\\Anaconda\\condabin"
+        - "E:\\Anaconda\\Lib\\site-packages\\PySide6"
+        - "E:\\Anaconda"
+        - "E:\\Anaconda\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\Library\\usr\\bin"
+        - "E:\\Anaconda\\Library\\bin"
+        - "E:\\Anaconda\\Scripts"
+        - "E:\\Oculus\\Support\\oculus-runtime"
+        - "C:\\Program Files (x86)\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files (x86)\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Program Files\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\eSpeak NG"
+        - "E:\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Artem\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "."
+        - "C:\\Users\\Artem\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Artem\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Artem\\.dotnet\\tools"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 18.4.0+6e61e96ac for .NET Framework
+      Build started 2026-04-19 15:29:56.
+      
+      Project "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\4.2.3\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        E:\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        E:\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\4.2.3\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=E:\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      Done Building Project "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\4.2.3\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:01.43
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/4.2.3/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "E:/Anaconda/envs/test/"
+      - "E:/Anaconda/envs/test/Library/mingw-w64/bin/"
+      - "E:/Anaconda/envs/test/Library/usr/bin/"
+      - "E:/Anaconda/envs/test/Library/bin/"
+      - "E:/Anaconda/envs/test/Scripts/"
+      - "E:/Anaconda/envs/test/bin/"
+      - "E:/Anaconda/condabin/"
+      - "E:/Anaconda/Lib/site-packages/PySide6/"
+      - "E:/Anaconda/"
+      - "E:/Anaconda/Library/mingw-w64/bin/"
+      - "E:/Anaconda/Library/usr/bin/"
+      - "E:/Anaconda/Library/bin/"
+      - "E:/Anaconda/Scripts/"
+      - "E:/Oculus/Support/oculus-runtime/"
+      - "C:/Program Files (x86)/Razer Chroma SDK/bin/"
+      - "C:/Program Files/Razer Chroma SDK/bin/"
+      - "C:/Program Files (x86)/Razer/ChromaBroadcast/bin/"
+      - "C:/Program Files/Razer/ChromaBroadcast/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/eSpeak NG/"
+      - "E:/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Artem/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Artem/source/repos/cpputils-conda-test/test/"
+      - "C:/Users/Artem/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Artem/AppData/Roaming/npm/"
+      - "C:/Users/Artem/.dotnet/tools/"
+    searched_directories:
+      - "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.com"
+    found: "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "E:\\Anaconda\\envs\\test"
+        - "E:\\Anaconda\\envs\\test\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\usr\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\bin"
+        - "E:\\Anaconda\\envs\\test\\Scripts"
+        - "E:\\Anaconda\\envs\\test\\bin"
+        - "E:\\Anaconda\\condabin"
+        - "E:\\Anaconda\\Lib\\site-packages\\PySide6"
+        - "E:\\Anaconda"
+        - "E:\\Anaconda\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\Library\\usr\\bin"
+        - "E:\\Anaconda\\Library\\bin"
+        - "E:\\Anaconda\\Scripts"
+        - "E:\\Oculus\\Support\\oculus-runtime"
+        - "C:\\Program Files (x86)\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files (x86)\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Program Files\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\eSpeak NG"
+        - "E:\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Artem\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "."
+        - "C:\\Users\\Artem\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Artem\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Artem\\.dotnet\\tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "E:/Anaconda/envs/test/"
+      - "E:/Anaconda/envs/test/Library/mingw-w64/bin/"
+      - "E:/Anaconda/envs/test/Library/usr/bin/"
+      - "E:/Anaconda/envs/test/Library/bin/"
+      - "E:/Anaconda/envs/test/Scripts/"
+      - "E:/Anaconda/envs/test/bin/"
+      - "E:/Anaconda/condabin/"
+      - "E:/Anaconda/Lib/site-packages/PySide6/"
+      - "E:/Anaconda/"
+      - "E:/Anaconda/Library/mingw-w64/bin/"
+      - "E:/Anaconda/Library/usr/bin/"
+      - "E:/Anaconda/Library/bin/"
+      - "E:/Anaconda/Scripts/"
+      - "E:/Oculus/Support/oculus-runtime/"
+      - "C:/Program Files (x86)/Razer Chroma SDK/bin/"
+      - "C:/Program Files/Razer Chroma SDK/bin/"
+      - "C:/Program Files (x86)/Razer/ChromaBroadcast/bin/"
+      - "C:/Program Files/Razer/ChromaBroadcast/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/eSpeak NG/"
+      - "E:/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Artem/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Artem/source/repos/cpputils-conda-test/test/"
+      - "C:/Users/Artem/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Artem/AppData/Roaming/npm/"
+      - "C:/Users/Artem/.dotnet/tools/"
+    searched_directories:
+      - "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.com"
+      - "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.exe"
+      - "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link"
+      - "E:/Anaconda/envs/test/lld-link.com"
+      - "E:/Anaconda/envs/test/lld-link.exe"
+      - "E:/Anaconda/envs/test/lld-link"
+      - "E:/Anaconda/envs/test/Library/mingw-w64/bin/lld-link.com"
+      - "E:/Anaconda/envs/test/Library/mingw-w64/bin/lld-link.exe"
+      - "E:/Anaconda/envs/test/Library/mingw-w64/bin/lld-link"
+      - "E:/Anaconda/envs/test/Library/usr/bin/lld-link.com"
+      - "E:/Anaconda/envs/test/Library/usr/bin/lld-link.exe"
+      - "E:/Anaconda/envs/test/Library/usr/bin/lld-link"
+      - "E:/Anaconda/envs/test/Library/bin/lld-link.com"
+      - "E:/Anaconda/envs/test/Library/bin/lld-link.exe"
+      - "E:/Anaconda/envs/test/Library/bin/lld-link"
+      - "E:/Anaconda/envs/test/Scripts/lld-link.com"
+      - "E:/Anaconda/envs/test/Scripts/lld-link.exe"
+      - "E:/Anaconda/envs/test/Scripts/lld-link"
+      - "E:/Anaconda/envs/test/bin/lld-link.com"
+      - "E:/Anaconda/envs/test/bin/lld-link.exe"
+      - "E:/Anaconda/envs/test/bin/lld-link"
+      - "E:/Anaconda/condabin/lld-link.com"
+      - "E:/Anaconda/condabin/lld-link.exe"
+      - "E:/Anaconda/condabin/lld-link"
+      - "E:/Anaconda/Lib/site-packages/PySide6/lld-link.com"
+      - "E:/Anaconda/Lib/site-packages/PySide6/lld-link.exe"
+      - "E:/Anaconda/Lib/site-packages/PySide6/lld-link"
+      - "E:/Anaconda/lld-link.com"
+      - "E:/Anaconda/lld-link.exe"
+      - "E:/Anaconda/lld-link"
+      - "E:/Anaconda/Library/mingw-w64/bin/lld-link.com"
+      - "E:/Anaconda/Library/mingw-w64/bin/lld-link.exe"
+      - "E:/Anaconda/Library/mingw-w64/bin/lld-link"
+      - "E:/Anaconda/Library/usr/bin/lld-link.com"
+      - "E:/Anaconda/Library/usr/bin/lld-link.exe"
+      - "E:/Anaconda/Library/usr/bin/lld-link"
+      - "E:/Anaconda/Library/bin/lld-link.com"
+      - "E:/Anaconda/Library/bin/lld-link.exe"
+      - "E:/Anaconda/Library/bin/lld-link"
+      - "E:/Anaconda/Scripts/lld-link.com"
+      - "E:/Anaconda/Scripts/lld-link.exe"
+      - "E:/Anaconda/Scripts/lld-link"
+      - "E:/Oculus/Support/oculus-runtime/lld-link.com"
+      - "E:/Oculus/Support/oculus-runtime/lld-link.exe"
+      - "E:/Oculus/Support/oculus-runtime/lld-link"
+      - "C:/Program Files (x86)/Razer Chroma SDK/bin/lld-link.com"
+      - "C:/Program Files (x86)/Razer Chroma SDK/bin/lld-link.exe"
+      - "C:/Program Files (x86)/Razer Chroma SDK/bin/lld-link"
+      - "C:/Program Files/Razer Chroma SDK/bin/lld-link.com"
+      - "C:/Program Files/Razer Chroma SDK/bin/lld-link.exe"
+      - "C:/Program Files/Razer Chroma SDK/bin/lld-link"
+      - "C:/Program Files (x86)/Razer/ChromaBroadcast/bin/lld-link.com"
+      - "C:/Program Files (x86)/Razer/ChromaBroadcast/bin/lld-link.exe"
+      - "C:/Program Files (x86)/Razer/ChromaBroadcast/bin/lld-link"
+      - "C:/Program Files/Razer/ChromaBroadcast/bin/lld-link.com"
+      - "C:/Program Files/Razer/ChromaBroadcast/bin/lld-link.exe"
+      - "C:/Program Files/Razer/ChromaBroadcast/bin/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/eSpeak NG/lld-link.com"
+      - "C:/Program Files/eSpeak NG/lld-link.exe"
+      - "C:/Program Files/eSpeak NG/lld-link"
+      - "E:/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "E:/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "E:/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Users/Artem/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/Artem/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/Artem/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/Artem/source/repos/cpputils-conda-test/test/lld-link.com"
+      - "C:/Users/Artem/source/repos/cpputils-conda-test/test/lld-link.exe"
+      - "C:/Users/Artem/source/repos/cpputils-conda-test/test/lld-link"
+      - "C:/Users/Artem/AppData/Local/Programs/Ollama/lld-link.com"
+      - "C:/Users/Artem/AppData/Local/Programs/Ollama/lld-link.exe"
+      - "C:/Users/Artem/AppData/Local/Programs/Ollama/lld-link"
+      - "C:/Users/Artem/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/Artem/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/Artem/AppData/Roaming/npm/lld-link"
+      - "C:/Users/Artem/.dotnet/tools/lld-link.com"
+      - "C:/Users/Artem/.dotnet/tools/lld-link.exe"
+      - "C:/Users/Artem/.dotnet/tools/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "E:\\Anaconda\\envs\\test"
+        - "E:\\Anaconda\\envs\\test\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\usr\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\bin"
+        - "E:\\Anaconda\\envs\\test\\Scripts"
+        - "E:\\Anaconda\\envs\\test\\bin"
+        - "E:\\Anaconda\\condabin"
+        - "E:\\Anaconda\\Lib\\site-packages\\PySide6"
+        - "E:\\Anaconda"
+        - "E:\\Anaconda\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\Library\\usr\\bin"
+        - "E:\\Anaconda\\Library\\bin"
+        - "E:\\Anaconda\\Scripts"
+        - "E:\\Oculus\\Support\\oculus-runtime"
+        - "C:\\Program Files (x86)\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files (x86)\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Program Files\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\eSpeak NG"
+        - "E:\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Artem\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "."
+        - "C:\\Users\\Artem\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Artem\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Artem\\.dotnet\\tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "E:/Anaconda/envs/test/"
+      - "E:/Anaconda/envs/test/Library/mingw-w64/bin/"
+      - "E:/Anaconda/envs/test/Library/usr/bin/"
+      - "E:/Anaconda/envs/test/Library/bin/"
+      - "E:/Anaconda/envs/test/Scripts/"
+      - "E:/Anaconda/envs/test/bin/"
+      - "E:/Anaconda/condabin/"
+      - "E:/Anaconda/Lib/site-packages/PySide6/"
+      - "E:/Anaconda/"
+      - "E:/Anaconda/Library/mingw-w64/bin/"
+      - "E:/Anaconda/Library/usr/bin/"
+      - "E:/Anaconda/Library/bin/"
+      - "E:/Anaconda/Scripts/"
+      - "E:/Oculus/Support/oculus-runtime/"
+      - "C:/Program Files (x86)/Razer Chroma SDK/bin/"
+      - "C:/Program Files/Razer Chroma SDK/bin/"
+      - "C:/Program Files (x86)/Razer/ChromaBroadcast/bin/"
+      - "C:/Program Files/Razer/ChromaBroadcast/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/eSpeak NG/"
+      - "E:/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Artem/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Artem/source/repos/cpputils-conda-test/test/"
+      - "C:/Users/Artem/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Artem/AppData/Roaming/npm/"
+      - "C:/Users/Artem/.dotnet/tools/"
+    searched_directories:
+      - "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.com"
+    found: "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "E:\\Anaconda\\envs\\test"
+        - "E:\\Anaconda\\envs\\test\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\usr\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\bin"
+        - "E:\\Anaconda\\envs\\test\\Scripts"
+        - "E:\\Anaconda\\envs\\test\\bin"
+        - "E:\\Anaconda\\condabin"
+        - "E:\\Anaconda\\Lib\\site-packages\\PySide6"
+        - "E:\\Anaconda"
+        - "E:\\Anaconda\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\Library\\usr\\bin"
+        - "E:\\Anaconda\\Library\\bin"
+        - "E:\\Anaconda\\Scripts"
+        - "E:\\Oculus\\Support\\oculus-runtime"
+        - "C:\\Program Files (x86)\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files (x86)\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Program Files\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\eSpeak NG"
+        - "E:\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Artem\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "."
+        - "C:\\Users\\Artem\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Artem\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Artem\\.dotnet\\tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "E:/Anaconda/envs/test/"
+      - "E:/Anaconda/envs/test/Library/mingw-w64/bin/"
+      - "E:/Anaconda/envs/test/Library/usr/bin/"
+      - "E:/Anaconda/envs/test/Library/bin/"
+      - "E:/Anaconda/envs/test/Scripts/"
+      - "E:/Anaconda/envs/test/bin/"
+      - "E:/Anaconda/condabin/"
+      - "E:/Anaconda/Lib/site-packages/PySide6/"
+      - "E:/Anaconda/"
+      - "E:/Anaconda/Library/mingw-w64/bin/"
+      - "E:/Anaconda/Library/usr/bin/"
+      - "E:/Anaconda/Library/bin/"
+      - "E:/Anaconda/Scripts/"
+      - "E:/Oculus/Support/oculus-runtime/"
+      - "C:/Program Files (x86)/Razer Chroma SDK/bin/"
+      - "C:/Program Files/Razer Chroma SDK/bin/"
+      - "C:/Program Files (x86)/Razer/ChromaBroadcast/bin/"
+      - "C:/Program Files/Razer/ChromaBroadcast/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/eSpeak NG/"
+      - "E:/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Artem/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Artem/source/repos/cpputils-conda-test/test/"
+      - "C:/Users/Artem/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Artem/AppData/Roaming/npm/"
+      - "C:/Users/Artem/.dotnet/tools/"
+    searched_directories:
+      - "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/mt.com"
+      - "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/mt.exe"
+      - "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/mt"
+      - "E:/Anaconda/envs/test/mt.com"
+      - "E:/Anaconda/envs/test/mt.exe"
+      - "E:/Anaconda/envs/test/mt"
+      - "E:/Anaconda/envs/test/Library/mingw-w64/bin/mt.com"
+      - "E:/Anaconda/envs/test/Library/mingw-w64/bin/mt.exe"
+      - "E:/Anaconda/envs/test/Library/mingw-w64/bin/mt"
+      - "E:/Anaconda/envs/test/Library/usr/bin/mt.com"
+      - "E:/Anaconda/envs/test/Library/usr/bin/mt.exe"
+      - "E:/Anaconda/envs/test/Library/usr/bin/mt"
+      - "E:/Anaconda/envs/test/Library/bin/mt.com"
+      - "E:/Anaconda/envs/test/Library/bin/mt.exe"
+      - "E:/Anaconda/envs/test/Library/bin/mt"
+      - "E:/Anaconda/envs/test/Scripts/mt.com"
+      - "E:/Anaconda/envs/test/Scripts/mt.exe"
+      - "E:/Anaconda/envs/test/Scripts/mt"
+      - "E:/Anaconda/envs/test/bin/mt.com"
+      - "E:/Anaconda/envs/test/bin/mt.exe"
+      - "E:/Anaconda/envs/test/bin/mt"
+      - "E:/Anaconda/condabin/mt.com"
+      - "E:/Anaconda/condabin/mt.exe"
+      - "E:/Anaconda/condabin/mt"
+      - "E:/Anaconda/Lib/site-packages/PySide6/mt.com"
+      - "E:/Anaconda/Lib/site-packages/PySide6/mt.exe"
+      - "E:/Anaconda/Lib/site-packages/PySide6/mt"
+      - "E:/Anaconda/mt.com"
+      - "E:/Anaconda/mt.exe"
+      - "E:/Anaconda/mt"
+      - "E:/Anaconda/Library/mingw-w64/bin/mt.com"
+      - "E:/Anaconda/Library/mingw-w64/bin/mt.exe"
+      - "E:/Anaconda/Library/mingw-w64/bin/mt"
+      - "E:/Anaconda/Library/usr/bin/mt.com"
+      - "E:/Anaconda/Library/usr/bin/mt.exe"
+      - "E:/Anaconda/Library/usr/bin/mt"
+      - "E:/Anaconda/Library/bin/mt.com"
+      - "E:/Anaconda/Library/bin/mt.exe"
+      - "E:/Anaconda/Library/bin/mt"
+      - "E:/Anaconda/Scripts/mt.com"
+      - "E:/Anaconda/Scripts/mt.exe"
+      - "E:/Anaconda/Scripts/mt"
+      - "E:/Oculus/Support/oculus-runtime/mt.com"
+      - "E:/Oculus/Support/oculus-runtime/mt.exe"
+      - "E:/Oculus/Support/oculus-runtime/mt"
+      - "C:/Program Files (x86)/Razer Chroma SDK/bin/mt.com"
+      - "C:/Program Files (x86)/Razer Chroma SDK/bin/mt.exe"
+      - "C:/Program Files (x86)/Razer Chroma SDK/bin/mt"
+      - "C:/Program Files/Razer Chroma SDK/bin/mt.com"
+      - "C:/Program Files/Razer Chroma SDK/bin/mt.exe"
+      - "C:/Program Files/Razer Chroma SDK/bin/mt"
+      - "C:/Program Files (x86)/Razer/ChromaBroadcast/bin/mt.com"
+      - "C:/Program Files (x86)/Razer/ChromaBroadcast/bin/mt.exe"
+      - "C:/Program Files (x86)/Razer/ChromaBroadcast/bin/mt"
+      - "C:/Program Files/Razer/ChromaBroadcast/bin/mt.com"
+      - "C:/Program Files/Razer/ChromaBroadcast/bin/mt.exe"
+      - "C:/Program Files/Razer/ChromaBroadcast/bin/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mt"
+      - "C:/Program Files/nodejs/mt.com"
+      - "C:/Program Files/nodejs/mt.exe"
+      - "C:/Program Files/nodejs/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Program Files/eSpeak NG/mt.com"
+      - "C:/Program Files/eSpeak NG/mt.exe"
+      - "C:/Program Files/eSpeak NG/mt"
+      - "E:/Windows Kits/10/Windows Performance Toolkit/mt.com"
+      - "E:/Windows Kits/10/Windows Performance Toolkit/mt.exe"
+      - "E:/Windows Kits/10/Windows Performance Toolkit/mt"
+      - "C:/Users/Artem/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/Artem/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/Artem/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/Artem/source/repos/cpputils-conda-test/test/mt.com"
+      - "C:/Users/Artem/source/repos/cpputils-conda-test/test/mt.exe"
+      - "C:/Users/Artem/source/repos/cpputils-conda-test/test/mt"
+      - "C:/Users/Artem/AppData/Local/Programs/Ollama/mt.com"
+      - "C:/Users/Artem/AppData/Local/Programs/Ollama/mt.exe"
+      - "C:/Users/Artem/AppData/Local/Programs/Ollama/mt"
+      - "C:/Users/Artem/AppData/Roaming/npm/mt.com"
+      - "C:/Users/Artem/AppData/Roaming/npm/mt.exe"
+      - "C:/Users/Artem/AppData/Roaming/npm/mt"
+      - "C:/Users/Artem/.dotnet/tools/mt.com"
+      - "C:/Users/Artem/.dotnet/tools/mt.exe"
+      - "C:/Users/Artem/.dotnet/tools/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "E:\\Anaconda\\envs\\test"
+        - "E:\\Anaconda\\envs\\test\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\usr\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\bin"
+        - "E:\\Anaconda\\envs\\test\\Scripts"
+        - "E:\\Anaconda\\envs\\test\\bin"
+        - "E:\\Anaconda\\condabin"
+        - "E:\\Anaconda\\Lib\\site-packages\\PySide6"
+        - "E:\\Anaconda"
+        - "E:\\Anaconda\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\Library\\usr\\bin"
+        - "E:\\Anaconda\\Library\\bin"
+        - "E:\\Anaconda\\Scripts"
+        - "E:\\Oculus\\Support\\oculus-runtime"
+        - "C:\\Program Files (x86)\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files (x86)\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Program Files\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\eSpeak NG"
+        - "E:\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Artem\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "."
+        - "C:\\Users\\Artem\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Artem\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Artem\\.dotnet\\tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "E:/Anaconda/envs/test/"
+      - "E:/Anaconda/envs/test/Library/mingw-w64/bin/"
+      - "E:/Anaconda/envs/test/Library/usr/bin/"
+      - "E:/Anaconda/envs/test/Library/bin/"
+      - "E:/Anaconda/envs/test/Scripts/"
+      - "E:/Anaconda/envs/test/bin/"
+      - "E:/Anaconda/condabin/"
+      - "E:/Anaconda/Lib/site-packages/PySide6/"
+      - "E:/Anaconda/"
+      - "E:/Anaconda/Library/mingw-w64/bin/"
+      - "E:/Anaconda/Library/usr/bin/"
+      - "E:/Anaconda/Library/bin/"
+      - "E:/Anaconda/Scripts/"
+      - "E:/Oculus/Support/oculus-runtime/"
+      - "C:/Program Files (x86)/Razer Chroma SDK/bin/"
+      - "C:/Program Files/Razer Chroma SDK/bin/"
+      - "C:/Program Files (x86)/Razer/ChromaBroadcast/bin/"
+      - "C:/Program Files/Razer/ChromaBroadcast/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/eSpeak NG/"
+      - "E:/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Artem/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Artem/source/repos/cpputils-conda-test/test/"
+      - "C:/Users/Artem/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Artem/AppData/Roaming/npm/"
+      - "C:/Users/Artem/.dotnet/tools/"
+    searched_directories:
+      - "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lib.com"
+    found: "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "E:\\Anaconda\\envs\\test"
+        - "E:\\Anaconda\\envs\\test\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\usr\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\bin"
+        - "E:\\Anaconda\\envs\\test\\Scripts"
+        - "E:\\Anaconda\\envs\\test\\bin"
+        - "E:\\Anaconda\\condabin"
+        - "E:\\Anaconda\\Lib\\site-packages\\PySide6"
+        - "E:\\Anaconda"
+        - "E:\\Anaconda\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\Library\\usr\\bin"
+        - "E:\\Anaconda\\Library\\bin"
+        - "E:\\Anaconda\\Scripts"
+        - "E:\\Oculus\\Support\\oculus-runtime"
+        - "C:\\Program Files (x86)\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files (x86)\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Program Files\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\eSpeak NG"
+        - "E:\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Artem\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "."
+        - "C:\\Users\\Artem\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Artem\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Artem\\.dotnet\\tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake:580 (enable_language)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake:553 (__windows_compiler_msvc_enable_rc)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/Platform/Windows-MSVC-CXX.cmake:6 (__windows_compiler_msvc)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeCXXInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "E:/Anaconda/envs/test/"
+      - "E:/Anaconda/envs/test/Library/mingw-w64/bin/"
+      - "E:/Anaconda/envs/test/Library/usr/bin/"
+      - "E:/Anaconda/envs/test/Library/bin/"
+      - "E:/Anaconda/envs/test/Scripts/"
+      - "E:/Anaconda/envs/test/bin/"
+      - "E:/Anaconda/condabin/"
+      - "E:/Anaconda/Lib/site-packages/PySide6/"
+      - "E:/Anaconda/"
+      - "E:/Anaconda/Library/mingw-w64/bin/"
+      - "E:/Anaconda/Library/usr/bin/"
+      - "E:/Anaconda/Library/bin/"
+      - "E:/Anaconda/Scripts/"
+      - "E:/Oculus/Support/oculus-runtime/"
+      - "C:/Program Files (x86)/Razer Chroma SDK/bin/"
+      - "C:/Program Files/Razer Chroma SDK/bin/"
+      - "C:/Program Files (x86)/Razer/ChromaBroadcast/bin/"
+      - "C:/Program Files/Razer/ChromaBroadcast/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/eSpeak NG/"
+      - "E:/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Artem/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Artem/source/repos/cpputils-conda-test/test/"
+      - "C:/Users/Artem/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Artem/AppData/Roaming/npm/"
+      - "C:/Users/Artem/.dotnet/tools/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "E:/Anaconda/Library/bin/"
+      - "E:/Anaconda/Library/sbin/"
+      - "E:/Anaconda/Library/"
+      - "C:/Program Files (x86)/cpputils_test/bin/"
+      - "C:/Program Files (x86)/cpputils_test/sbin/"
+      - "C:/Program Files (x86)/cpputils_test/"
+    searched_directories:
+      - "E:/Anaconda/envs/test/rc.com"
+      - "E:/Anaconda/envs/test/rc.exe"
+      - "E:/Anaconda/envs/test/rc"
+      - "E:/Anaconda/envs/test/Library/mingw-w64/bin/rc.com"
+      - "E:/Anaconda/envs/test/Library/mingw-w64/bin/rc.exe"
+      - "E:/Anaconda/envs/test/Library/mingw-w64/bin/rc"
+      - "E:/Anaconda/envs/test/Library/usr/bin/rc.com"
+      - "E:/Anaconda/envs/test/Library/usr/bin/rc.exe"
+      - "E:/Anaconda/envs/test/Library/usr/bin/rc"
+      - "E:/Anaconda/envs/test/Library/bin/rc.com"
+      - "E:/Anaconda/envs/test/Library/bin/rc.exe"
+      - "E:/Anaconda/envs/test/Library/bin/rc"
+      - "E:/Anaconda/envs/test/Scripts/rc.com"
+      - "E:/Anaconda/envs/test/Scripts/rc.exe"
+      - "E:/Anaconda/envs/test/Scripts/rc"
+      - "E:/Anaconda/envs/test/bin/rc.com"
+      - "E:/Anaconda/envs/test/bin/rc.exe"
+      - "E:/Anaconda/envs/test/bin/rc"
+      - "E:/Anaconda/condabin/rc.com"
+      - "E:/Anaconda/condabin/rc.exe"
+      - "E:/Anaconda/condabin/rc"
+      - "E:/Anaconda/Lib/site-packages/PySide6/rc.com"
+      - "E:/Anaconda/Lib/site-packages/PySide6/rc.exe"
+      - "E:/Anaconda/Lib/site-packages/PySide6/rc"
+      - "E:/Anaconda/rc.com"
+      - "E:/Anaconda/rc.exe"
+      - "E:/Anaconda/rc"
+      - "E:/Anaconda/Library/mingw-w64/bin/rc.com"
+      - "E:/Anaconda/Library/mingw-w64/bin/rc.exe"
+      - "E:/Anaconda/Library/mingw-w64/bin/rc"
+      - "E:/Anaconda/Library/usr/bin/rc.com"
+      - "E:/Anaconda/Library/usr/bin/rc.exe"
+      - "E:/Anaconda/Library/usr/bin/rc"
+      - "E:/Anaconda/Library/bin/rc.com"
+      - "E:/Anaconda/Library/bin/rc.exe"
+      - "E:/Anaconda/Library/bin/rc"
+      - "E:/Anaconda/Scripts/rc.com"
+      - "E:/Anaconda/Scripts/rc.exe"
+      - "E:/Anaconda/Scripts/rc"
+      - "E:/Oculus/Support/oculus-runtime/rc.com"
+      - "E:/Oculus/Support/oculus-runtime/rc.exe"
+      - "E:/Oculus/Support/oculus-runtime/rc"
+      - "C:/Program Files (x86)/Razer Chroma SDK/bin/rc.com"
+      - "C:/Program Files (x86)/Razer Chroma SDK/bin/rc.exe"
+      - "C:/Program Files (x86)/Razer Chroma SDK/bin/rc"
+      - "C:/Program Files/Razer Chroma SDK/bin/rc.com"
+      - "C:/Program Files/Razer Chroma SDK/bin/rc.exe"
+      - "C:/Program Files/Razer Chroma SDK/bin/rc"
+      - "C:/Program Files (x86)/Razer/ChromaBroadcast/bin/rc.com"
+      - "C:/Program Files (x86)/Razer/ChromaBroadcast/bin/rc.exe"
+      - "C:/Program Files (x86)/Razer/ChromaBroadcast/bin/rc"
+      - "C:/Program Files/Razer/ChromaBroadcast/bin/rc.com"
+      - "C:/Program Files/Razer/ChromaBroadcast/bin/rc.exe"
+      - "C:/Program Files/Razer/ChromaBroadcast/bin/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/rc"
+      - "C:/Program Files/nodejs/rc.com"
+      - "C:/Program Files/nodejs/rc.exe"
+      - "C:/Program Files/nodejs/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Program Files/eSpeak NG/rc.com"
+      - "C:/Program Files/eSpeak NG/rc.exe"
+      - "C:/Program Files/eSpeak NG/rc"
+      - "E:/Windows Kits/10/Windows Performance Toolkit/rc.com"
+      - "E:/Windows Kits/10/Windows Performance Toolkit/rc.exe"
+      - "E:/Windows Kits/10/Windows Performance Toolkit/rc"
+      - "C:/Users/Artem/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/Artem/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/Artem/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/Artem/source/repos/cpputils-conda-test/test/rc.com"
+      - "C:/Users/Artem/source/repos/cpputils-conda-test/test/rc.exe"
+      - "C:/Users/Artem/source/repos/cpputils-conda-test/test/rc"
+      - "C:/Users/Artem/AppData/Local/Programs/Ollama/rc.com"
+      - "C:/Users/Artem/AppData/Local/Programs/Ollama/rc.exe"
+      - "C:/Users/Artem/AppData/Local/Programs/Ollama/rc"
+      - "C:/Users/Artem/AppData/Roaming/npm/rc.com"
+      - "C:/Users/Artem/AppData/Roaming/npm/rc.exe"
+      - "C:/Users/Artem/AppData/Roaming/npm/rc"
+      - "C:/Users/Artem/.dotnet/tools/rc.com"
+      - "C:/Users/Artem/.dotnet/tools/rc.exe"
+      - "C:/Users/Artem/.dotnet/tools/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "E:/Anaconda/Library/bin/rc.com"
+      - "E:/Anaconda/Library/bin/rc.exe"
+      - "E:/Anaconda/Library/bin/rc"
+      - "E:/Anaconda/Library/sbin/rc.com"
+      - "E:/Anaconda/Library/sbin/rc.exe"
+      - "E:/Anaconda/Library/sbin/rc"
+      - "E:/Anaconda/Library/rc.com"
+      - "E:/Anaconda/Library/rc.exe"
+      - "E:/Anaconda/Library/rc"
+      - "C:/Program Files (x86)/cpputils_test/bin/rc.com"
+      - "C:/Program Files (x86)/cpputils_test/bin/rc.exe"
+      - "C:/Program Files (x86)/cpputils_test/bin/rc"
+      - "C:/Program Files (x86)/cpputils_test/sbin/rc.com"
+      - "C:/Program Files (x86)/cpputils_test/sbin/rc.exe"
+      - "C:/Program Files (x86)/cpputils_test/sbin/rc"
+      - "C:/Program Files (x86)/cpputils_test/rc.com"
+      - "C:/Program Files (x86)/cpputils_test/rc.exe"
+      - "C:/Program Files (x86)/cpputils_test/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "E:\\Anaconda\\envs\\test"
+        - "E:\\Anaconda\\envs\\test\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\usr\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\bin"
+        - "E:\\Anaconda\\envs\\test\\Scripts"
+        - "E:\\Anaconda\\envs\\test\\bin"
+        - "E:\\Anaconda\\condabin"
+        - "E:\\Anaconda\\Lib\\site-packages\\PySide6"
+        - "E:\\Anaconda"
+        - "E:\\Anaconda\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\Library\\usr\\bin"
+        - "E:\\Anaconda\\Library\\bin"
+        - "E:\\Anaconda\\Scripts"
+        - "E:\\Oculus\\Support\\oculus-runtime"
+        - "C:\\Program Files (x86)\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files (x86)\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Program Files\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\eSpeak NG"
+        - "E:\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Artem\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "."
+        - "C:\\Users\\Artem\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Artem\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Artem\\.dotnet\\tools"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/cpputils_test"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "E:/Anaconda/Library"
+        - "C:/Program Files (x86)/cpputils_test"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-ckgatb"
+      binary: "C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-ckgatb"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-ckgatb'
+        
+        Run Build Command(s): "E:/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_5ed2c.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        MSBuild version 18.4.0+6e61e96ac for .NET Framework
+        Build started 2026-04-19 15:29:58.
+        
+        Project "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ckgatb\\cmTC_5ed2c.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ckgatb\\Debug\\".
+          Creating directory "cmTC_5ed2c.dir\\Debug\\cmTC_5ed2c.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_5ed2c.dir\\Debug\\cmTC_5ed2c.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_5ed2c.dir\\Debug\\cmTC_5ed2c.tlog\\unsuccessfulbuild".
+        ClCompile:
+          E:\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_5ed2c.dir\\Debug\\\\" /Fd"cmTC_5ed2c.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "E:\\Anaconda\\Library\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35728 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_5ed2c.dir\\Debug\\\\" /Fd"cmTC_5ed2c.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "E:\\Anaconda\\Library\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          E:\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ckgatb\\Debug\\cmTC_5ed2c.exe" /INCREMENTAL /ILK:"cmTC_5ed2c.dir\\Debug\\cmTC_5ed2c.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-ckgatb/Debug/cmTC_5ed2c.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-ckgatb/Debug/cmTC_5ed2c.lib" /MACHINE:X64  /machine:x64 cmTC_5ed2c.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_5ed2c.vcxproj -> C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ckgatb\\Debug\\cmTC_5ed2c.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_5ed2c.dir\\Debug\\cmTC_5ed2c.tlog\\unsuccessfulbuild".
+          Touching "cmTC_5ed2c.dir\\Debug\\cmTC_5ed2c.tlog\\cmTC_5ed2c.lastbuildstate".
+        Done Building Project "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ckgatb\\cmTC_5ed2c.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.45
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "E:/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.50.35728.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "E:/Anaconda/envs/test/Lib/cmake/cpputils/cpputilsConfig.cmake:28 (find_dependency)"
+      - "CMakeLists.txt:11 (find_package)"
+    name: "fmt"
+    configs:
+      -
+        filename: "fmtConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "fmt-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "fmt"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/pkgRedirects/fmtConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/pkgRedirects/fmt-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Lib/fmtConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Lib/fmt-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Lib/cmake/fmtConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Lib/cmake/fmt-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/fmtConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/fmt-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Library/fmtConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Library/fmt-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Library/lib/cmake/fmt/fmtConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "E:/Anaconda/envs/test/Library/lib/cmake/fmt/fmt-config.cmake"
+      mode: "config"
+      version: "12.1.0"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "E:/Anaconda/envs/test/Lib"
+      ENV{PATH}:
+        - "E:\\Anaconda\\envs\\test"
+        - "E:\\Anaconda\\envs\\test\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\usr\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\bin"
+        - "E:\\Anaconda\\envs\\test\\Scripts"
+        - "E:\\Anaconda\\envs\\test\\bin"
+        - "E:\\Anaconda\\condabin"
+        - "E:\\Anaconda\\Lib\\site-packages\\PySide6"
+        - "E:\\Anaconda"
+        - "E:\\Anaconda\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\Library\\usr\\bin"
+        - "E:\\Anaconda\\Library\\bin"
+        - "E:\\Anaconda\\Scripts"
+        - "E:\\Oculus\\Support\\oculus-runtime"
+        - "C:\\Program Files (x86)\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files (x86)\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Program Files\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\eSpeak NG"
+        - "E:\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Artem\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "."
+        - "C:\\Users\\Artem\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Artem\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Artem\\.dotnet\\tools"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/cpputils_test"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "E:/Anaconda/Library"
+        - "C:/Program Files (x86)/cpputils_test"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CheckCXXSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/FindThreads.cmake:162 (check_cxx_source_compiles)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "E:/Anaconda/envs/test/Library/lib/cmake/spdlog/spdlogConfig.cmake:30 (find_package)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "E:/Anaconda/envs/test/Lib/cmake/cpputils/cpputilsConfig.cmake:29 (find_dependency)"
+      - "CMakeLists.txt:11 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-0najbc"
+      binary: "C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-0najbc"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-0najbc'
+        
+        Run Build Command(s): "E:/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_8d0c4.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        MSBuild version 18.4.0+6e61e96ac for .NET Framework
+        Build started 2026-04-19 15:29:59.
+        
+        Project "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0najbc\\cmTC_8d0c4.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0najbc\\Debug\\".
+          Creating directory "cmTC_8d0c4.dir\\Debug\\cmTC_8d0c4.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_8d0c4.dir\\Debug\\cmTC_8d0c4.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_8d0c4.dir\\Debug\\cmTC_8d0c4.tlog\\unsuccessfulbuild".
+        ClCompile:
+          E:\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_8d0c4.dir\\Debug\\\\" /Fd"cmTC_8d0c4.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0najbc\\src.cxx"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35728 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_8d0c4.dir\\Debug\\\\" /Fd"cmTC_8d0c4.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0najbc\\src.cxx"
+          src.cxx
+        C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0najbc\\src.cxx(1,10): error C1083: Cannot open include file: 'pthread.h': No such file or directory [C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0najbc\\cmTC_8d0c4.vcxproj]
+        Done Building Project "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0najbc\\cmTC_8d0c4.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0najbc\\cmTC_8d0c4.vcxproj" (default target) (1) ->
+        (ClCompile target) -> 
+          C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0najbc\\src.cxx(1,10): error C1083: Cannot open include file: 'pthread.h': No such file or directory [C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0najbc\\cmTC_8d0c4.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.29
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/FindThreads.cmake:238 (_threads_check_lib)"
+      - "E:/Anaconda/envs/test/Library/lib/cmake/spdlog/spdlogConfig.cmake:30 (find_package)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "E:/Anaconda/envs/test/Lib/cmake/cpputils/cpputilsConfig.cmake:29 (find_dependency)"
+      - "CMakeLists.txt:11 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-ujynba"
+      binary: "C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-ujynba"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-ujynba'
+        
+        Run Build Command(s): "E:/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_2e7ea.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        MSBuild version 18.4.0+6e61e96ac for .NET Framework
+        Build started 2026-04-19 15:29:59.
+        
+        Project "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ujynba\\cmTC_2e7ea.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ujynba\\Debug\\".
+          Creating directory "cmTC_2e7ea.dir\\Debug\\cmTC_2e7ea.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_2e7ea.dir\\Debug\\cmTC_2e7ea.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_2e7ea.dir\\Debug\\cmTC_2e7ea.tlog\\unsuccessfulbuild".
+        ClCompile:
+          E:\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_2e7ea.dir\\Debug\\\\" /Fd"cmTC_2e7ea.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ujynba\\CheckFunctionExists.cxx"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35728 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_2e7ea.dir\\Debug\\\\" /Fd"cmTC_2e7ea.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ujynba\\CheckFunctionExists.cxx"
+          CheckFunctionExists.cxx
+        Link:
+          E:\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ujynba\\Debug\\cmTC_2e7ea.exe" /INCREMENTAL /ILK:"cmTC_2e7ea.dir\\Debug\\cmTC_2e7ea.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-ujynba/Debug/cmTC_2e7ea.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-ujynba/Debug/cmTC_2e7ea.lib" /MACHINE:X64  /machine:x64 cmTC_2e7ea.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ujynba\\cmTC_2e7ea.vcxproj]
+        Done Building Project "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ujynba\\cmTC_2e7ea.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ujynba\\cmTC_2e7ea.vcxproj" (default target) (1) ->
+        (Link target) -> 
+          LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ujynba\\cmTC_2e7ea.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.30
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/FindThreads.cmake:239 (_threads_check_lib)"
+      - "E:/Anaconda/envs/test/Library/lib/cmake/spdlog/spdlogConfig.cmake:30 (find_package)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "E:/Anaconda/envs/test/Lib/cmake/cpputils/cpputilsConfig.cmake:29 (find_dependency)"
+      - "CMakeLists.txt:11 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-aenxlp"
+      binary: "C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-aenxlp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-aenxlp'
+        
+        Run Build Command(s): "E:/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_b4ab5.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        MSBuild version 18.4.0+6e61e96ac for .NET Framework
+        Build started 2026-04-19 15:30:00.
+        
+        Project "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-aenxlp\\cmTC_b4ab5.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-aenxlp\\Debug\\".
+          Creating directory "cmTC_b4ab5.dir\\Debug\\cmTC_b4ab5.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_b4ab5.dir\\Debug\\cmTC_b4ab5.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_b4ab5.dir\\Debug\\cmTC_b4ab5.tlog\\unsuccessfulbuild".
+        ClCompile:
+          E:\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_b4ab5.dir\\Debug\\\\" /Fd"cmTC_b4ab5.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-aenxlp\\CheckFunctionExists.cxx"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35728 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_b4ab5.dir\\Debug\\\\" /Fd"cmTC_b4ab5.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-aenxlp\\CheckFunctionExists.cxx"
+          CheckFunctionExists.cxx
+        Link:
+          E:\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-aenxlp\\Debug\\cmTC_b4ab5.exe" /INCREMENTAL /ILK:"cmTC_b4ab5.dir\\Debug\\cmTC_b4ab5.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-aenxlp/Debug/cmTC_b4ab5.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/CMakeScratch/TryCompile-aenxlp/Debug/cmTC_b4ab5.lib" /MACHINE:X64  /machine:x64 cmTC_b4ab5.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthread.lib' [C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-aenxlp\\cmTC_b4ab5.vcxproj]
+        Done Building Project "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-aenxlp\\cmTC_b4ab5.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-aenxlp\\cmTC_b4ab5.vcxproj" (default target) (1) ->
+        (Link target) -> 
+          LINK : fatal error LNK1104: cannot open file 'pthread.lib' [C:\\Users\\Artem\\source\\repos\\cpputils-conda-test\\test\\build\\CMakeFiles\\CMakeScratch\\TryCompile-aenxlp\\cmTC_b4ab5.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.32
+        
+      exitCode: 1
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "E:/Anaconda/envs/test/Lib/cmake/cpputils/cpputilsConfig.cmake:29 (find_dependency)"
+      - "CMakeLists.txt:11 (find_package)"
+    name: "spdlog"
+    configs:
+      -
+        filename: "spdlogConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "spdlog-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "spdlog"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/pkgRedirects/spdlogConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/pkgRedirects/spdlog-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Lib/spdlogConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Lib/spdlog-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Lib/cmake/spdlogConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Lib/cmake/spdlog-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/spdlogConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/spdlog-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Library/spdlogConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Library/spdlog-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "E:/Anaconda/envs/test/Library/lib/cmake/spdlog/spdlogConfig.cmake"
+      mode: "config"
+      version: "1.17.0"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "E:/Anaconda/envs/test/Lib"
+      ENV{PATH}:
+        - "E:\\Anaconda\\envs\\test"
+        - "E:\\Anaconda\\envs\\test\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\usr\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\bin"
+        - "E:\\Anaconda\\envs\\test\\Scripts"
+        - "E:\\Anaconda\\envs\\test\\bin"
+        - "E:\\Anaconda\\condabin"
+        - "E:\\Anaconda\\Lib\\site-packages\\PySide6"
+        - "E:\\Anaconda"
+        - "E:\\Anaconda\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\Library\\usr\\bin"
+        - "E:\\Anaconda\\Library\\bin"
+        - "E:\\Anaconda\\Scripts"
+        - "E:\\Oculus\\Support\\oculus-runtime"
+        - "C:\\Program Files (x86)\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files (x86)\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Program Files\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\eSpeak NG"
+        - "E:\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Artem\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "."
+        - "C:\\Users\\Artem\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Artem\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Artem\\.dotnet\\tools"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/cpputils_test"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "E:/Anaconda/Library"
+        - "C:/Program Files (x86)/cpputils_test"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "E:/Anaconda/Library/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "E:/Anaconda/envs/test/Lib/cmake/cpputils/cpputilsConfig.cmake:30 (find_dependency)"
+      - "CMakeLists.txt:11 (find_package)"
+    name: "nlohmann_json"
+    configs:
+      -
+        filename: "nlohmann_jsonConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "nlohmann_json-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "nlohmann_json"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/pkgRedirects/nlohmann_jsonConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/pkgRedirects/nlohmann_json-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Lib/nlohmann_jsonConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Lib/nlohmann_json-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Lib/cmake/nlohmann_jsonConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Lib/cmake/nlohmann_json-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/nlohmann_jsonConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/nlohmann_json-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Library/nlohmann_jsonConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Library/nlohmann_json-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "E:/Anaconda/envs/test/Library/share/cmake/nlohmann_json/nlohmann_jsonConfig.cmake"
+      mode: "config"
+      version: "3.11.2"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "E:/Anaconda/envs/test/Lib"
+      ENV{PATH}:
+        - "E:\\Anaconda\\envs\\test"
+        - "E:\\Anaconda\\envs\\test\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\usr\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\bin"
+        - "E:\\Anaconda\\envs\\test\\Scripts"
+        - "E:\\Anaconda\\envs\\test\\bin"
+        - "E:\\Anaconda\\condabin"
+        - "E:\\Anaconda\\Lib\\site-packages\\PySide6"
+        - "E:\\Anaconda"
+        - "E:\\Anaconda\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\Library\\usr\\bin"
+        - "E:\\Anaconda\\Library\\bin"
+        - "E:\\Anaconda\\Scripts"
+        - "E:\\Oculus\\Support\\oculus-runtime"
+        - "C:\\Program Files (x86)\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files (x86)\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Program Files\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\eSpeak NG"
+        - "E:\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Artem\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "."
+        - "C:\\Users\\Artem\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Artem\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Artem\\.dotnet\\tools"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/cpputils_test"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "E:/Anaconda/Library"
+        - "C:/Program Files (x86)/cpputils_test"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "CMakeLists.txt:11 (find_package)"
+    name: "cpputils"
+    configs:
+      -
+        filename: "cpputilsConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "cpputils-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "cpputils"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/pkgRedirects/cpputilsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/pkgRedirects/cpputils-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Lib/cpputilsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Lib/cpputils-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Lib/cmake/cpputilsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/Lib/cmake/cpputils-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/cpputilsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "E:/Anaconda/envs/test/cpputils-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "E:/Anaconda/envs/test/Lib/cmake/cpputils/cpputilsConfig.cmake"
+      mode: "config"
+      version: "1.0.0"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "E:/Anaconda/envs/test/Lib"
+      ENV{PATH}:
+        - "E:\\Anaconda\\envs\\test"
+        - "E:\\Anaconda\\envs\\test\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\usr\\bin"
+        - "E:\\Anaconda\\envs\\test\\Library\\bin"
+        - "E:\\Anaconda\\envs\\test\\Scripts"
+        - "E:\\Anaconda\\envs\\test\\bin"
+        - "E:\\Anaconda\\condabin"
+        - "E:\\Anaconda\\Lib\\site-packages\\PySide6"
+        - "E:\\Anaconda"
+        - "E:\\Anaconda\\Library\\mingw-w64\\bin"
+        - "E:\\Anaconda\\Library\\usr\\bin"
+        - "E:\\Anaconda\\Library\\bin"
+        - "E:\\Anaconda\\Scripts"
+        - "E:\\Oculus\\Support\\oculus-runtime"
+        - "C:\\Program Files (x86)\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files\\Razer Chroma SDK\\bin"
+        - "C:\\Program Files (x86)\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Program Files\\Razer\\ChromaBroadcast\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\eSpeak NG"
+        - "E:\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Artem\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "."
+        - "C:\\Users\\Artem\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Artem\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Artem\\.dotnet\\tools"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/cpputils_test"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "E:/Anaconda/Library"
+        - "C:/Program Files (x86)/cpputils_test"
+...

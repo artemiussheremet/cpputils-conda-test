@@ -1,0 +1,37 @@
+package:
+  name: cpputils
+  version: "1.0.0"
+
+source:
+  path: ../src
+
+build:
+  number: 0
+
+requirements:
+  build:
+    - {{ compiler('cxx') }}
+    - cmake
+    - ninja
+  host:
+    - fmt
+    - spdlog
+    - nlohmann_json
+  run:
+    - fmt
+    - spdlog
+    - nlohmann_json
+test:
+  requires:
+    - python
+  files:
+    - check_installed.py
+  commands:
+    - "\"%PREFIX%\\python.exe\" check_installed.py"  # [win]
+    - "$PREFIX/bin/python check_installed.py"        # [not win]
+about:
+  home: https://github.com/artemiussheremet/cpputils-conda-test
+  license: MIT
+  license_file: ../LICENSE
+  summary: "C++ utilities library packaged with conda-build"
+  description: "Demonstrates conda packaging of C++ libraries with CMake config files."

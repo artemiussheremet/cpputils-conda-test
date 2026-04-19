@@ -1,0 +1,3 @@
+C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/cpputils_test.dir
+C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Artem/source/repos/cpputils-conda-test/test/build/CMakeFiles/ZERO_CHECK.dir
